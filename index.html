@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#171923"><link rel="manifest" href="manifest.webmanifest">
+<title>B站净化器</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="brand"><span class="shield">盾</span><div><h1>B站净化器</h1><p>本地内容筛查 · 不连接B站账号</p></div></div><span class="tag">iPhone 版</span></header>
+<main>
+<section class="panel intro"><h2>让信息流清爽一点</h2><p>粘贴公开的 UP 主主页链接、视频链接，或复制账号简介/视频标题。工具会按可见文本给出风险提示，供你审核。</p></section>
+<section class="panel">
+<h2>添加待分析内容</h2>
+<label for="account">UP主昵称（可选）</label><input id="account" placeholder="例如：某某说天下">
+<label for="url">B站链接（可选）</label><input id="url" inputmode="url" placeholder="https://space.bilibili.com/...">
+<label for="evidence">简介、标题或投稿特征</label><textarea id="evidence" rows="5" placeholder="粘贴你看到的公开文字……"></textarea>
+<button id="analyze" class="primary">分析并加入审核</button><p class="hint">目前为本地规则筛查，不会访问链接或自动判断视频画面。</p>
+</section>
+<section class="panel">
+<div class="section-head"><h2>筛查规则</h2><button id="resetRules" class="quiet">恢复默认</button></div>
+<div id="rules"></div>
+</section>
+<section class="panel">
+<div class="section-head"><h2>待审核名单</h2><span id="count" class="counter">0</span></div>
+<div id="records" class="empty">还没有记录。添加内容后会显示在这里。</div>
+</section>
+<section class="panel">
+<h2>使用说明</h2><ol><li>在B站找到不想看的账号或视频，复制链接及可见文字。</li><li>回到本工具粘贴并分析。</li><li>检查命中理由；确认后可标记为“已处理”，或加入白名单。</li><li>真正拉黑仍需在B站官方App内完成。</li></ol>
+</section>
+</main>
+<footer>数据仅保存在此浏览器本机。清除 Safari 网站数据可能会删除记录。</footer>
+<script src="app.js"></script>
+</body></html>
